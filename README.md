@@ -19,7 +19,6 @@ I build things, break them, figure out why they broke — and make them better.
 
 My comfort zone is the messy middle between code and hardware: automation, embedded systems, things that blink, beep and occasionally catch fire *(only once)*. I'm just as much at home in AI and machine learning — from training and fine-tuning models to wiring them into systems that actually do something.
 
-Java is my home language (fittingly — friends call me **Java**), but I'll pick up whatever the problem needs.
 
 ```text
 ◆ studying     BSc Computer Science @ ELTE Budapest
